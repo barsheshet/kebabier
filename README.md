@@ -1,3 +1,5 @@
+
+
 # kebabier
 
 ## What is this?
@@ -16,6 +18,8 @@ People really encounter this issue! [look](https://twitter.com/kentcdodds/status
 Other than that, [there are many advantages of using kebab-case naming convention.](https://www.reddit.com/r/javascript/comments/bfavm7/i_switched_to_all_lowercase_file_names_and_i_love/)
 
 ## How to Use?
+
+Requires Node.js >=12.
 
 `npx kebabier <directory name>`
 
